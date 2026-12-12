@@ -1,0 +1,26 @@
+# Node / Capacitor 依赖
+node_modules/
+**/node_modules/
+
+# Gradle / Android 构建产物
+.gradle/
+**/.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.externalNativeBuild/
+.cxx/
+
+# 工具与系统
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# 同步生成的 www 副本（由 tools/sync-android.js 重建）
+android-app/www/
+
+# WorkBuddy 会话数据
+.workbuddy/

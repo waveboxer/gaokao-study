@@ -1,0 +1,9 @@
+{
+  "appId": "com.buddy.gaokao.selfstudy",
+  "appName": "高中理科自学助手",
+  "webDir": "www",
+  "loggingBehavior": "none",
+  "android": {
+    "allowMixedContent": false
+  }
+}

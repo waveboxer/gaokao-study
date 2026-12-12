@@ -1,0 +1,17 @@
+{
+  "name": "gaokao-selfstudy",
+  "version": "1.4.0",
+  "description": "高中理科自学助手 - 生物/物理（人教版2019课标版）",
+  "private": true,
+  "scripts": {
+    "serve": "python -m http.server 8899",
+    "sync": "node tools/sync-android.js && cd android-app && npx cap sync android",
+    "build:apk": "node tools/sync-android.js && cd android-app && npx cap sync android && cd android && ./gradlew assembleDebug",
+    "check": "node tools/check-data.js"
+  },
+  "devDependencies": {
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/android": "^6.1.0"
+  }
+}
